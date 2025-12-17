@@ -1,0 +1,10 @@
+{
+	"id": "better-hw",
+	"name": "Better HW",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Local OCR and Math Practice",
+	"author": "You",
+	"authorUrl": "",
+	"isDesktopOnly": true
+}
